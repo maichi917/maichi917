@@ -38,7 +38,7 @@
 
 ### 今日なに着てく？
 
-![今日なに着てく？](https://kyo-nani-kiteku.onrender.com/ogp.jpg)
+![今日なに着てく？](https://raw.githubusercontent.com/maichi917/kyo-nani-kiteku/main/public/ogp.jpg)
 
 今日の天気とおすすめの服装を確認できるアプリです。
 お友達登録すると、「今日なにちゃん」が毎朝7時にLINEで天気とおすすめの服装をお知らせしてくれます。
@@ -46,7 +46,7 @@
 
 複数のAPIをつないで「人の代わりに自動で動く仕組み」を作ってみたくて開発しました。
 
-**アプリURL：** https://kyo-nani-kiteku.onrender.com
+**アプリURL：** 現在は停止中（2026-12-25〜）
 
 **GitHub URL：** https://github.com/maichi917/kyo-nani-kiteku
 
